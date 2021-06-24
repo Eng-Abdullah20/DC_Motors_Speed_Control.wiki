@@ -20,7 +20,8 @@ int  motorSpeed2 = 0;
 }
 
 void loop() {
-  int xAxis = analogRead(A0); // Read Joystick's X-axis movement
+  int xAxis = analogRead(A0); 
+// Read Joystick's X-axis movement
   int yAxis = analogRead(A1); // Read Joystick's Y-axis movement
   // Y-axis used for vertical control (forward and backward)
   if (yAxis <= 50) {
